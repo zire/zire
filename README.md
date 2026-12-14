@@ -35,6 +35,7 @@ I also write about **digital sovereignty**: crypto, AI, Web3, decentralization, 
 ## Connect
 
 - Website: [herbertyang.xyz](https://herbertyang.xyz)
+- Email: [hello@herbertyang.xyz](mailto:hello@herbertyang.xyz)
 - X / Twitter: [@herbertyang](https://x.com/herbertyang)
 - GitHub: [@zire](https://github.com/zire)
 - GitHub orgs: [Inturious Labs](https://github.com/Inturious-Labs) · [ic123-xyz](https://github.com/ic123-xyz)
