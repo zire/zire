@@ -39,3 +39,4 @@ I also write about **digital sovereignty**: crypto, AI, Web3, decentralization, 
 - GitHub: [@zire](https://github.com/zire)
 - GitHub orgs: [Inturious Labs](https://github.com/Inturious-Labs) · [ic123-xyz](https://github.com/ic123-xyz)
 - LinkedIn: [herbertyang](https://www.linkedin.com/in/herbertyang/)
+- Reddit: [zynphendale](https://www.reddit.com/user/zynphendale)
