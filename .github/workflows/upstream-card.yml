@@ -13,6 +13,7 @@ jobs:
         with:
           theme: auto            # follows the viewer's light/dark setting; or dark / light
           top: 6                 # projects shown on the SVG card
+          exclude: Inturious-Labs  # leave out my own studio's repos; keep external projects only
           readme: README.md      # also write the full list of every project between the markers
       - run: |
           git config user.name "github-actions[bot]"
