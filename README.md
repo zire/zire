@@ -20,6 +20,15 @@ I also write about **digital sovereignty**: crypto, AI, Web3, decentralization, 
 - Founder and admin of [Inturious Labs](https://github.com/Inturious-Labs) — the studio umbrella behind **11 launched products**, each with a live, public production site for creators, investors, and builders.
 - Admin and core contributor of [ic123-xyz](https://github.com/ic123-xyz), the Internet Computer Protocol (ICP) developer community — maintainer of [ic123](https://github.com/ic123-xyz/ic123), the Chinese-language ICP developer resource and community growth path at [ic123.xyz](https://ic123.xyz) (185 contributions). Learn ICP at the DFINITY Foundation's landing site: [internetcomputer.org](https://internetcomputer.org).
 
+## Upstream Contributions
+
+Pull requests I got merged into other people's public repositories — the projects that accepted my work, grouped by project with stars and language.
+
+![Upstream contributions](upstream-card.svg)
+
+<!-- upstream-card:start -->
+<!-- upstream-card:end -->
+
 ## Projects
 
 - [Digital Sovereignty Chronicle](https://digitalsovereignty.herbertyang.xyz/) — front-row view and practical insights on AI, crypto, decentralization, and data sovereignty. [Repo](https://github.com/Inturious-Labs/digital-sovereignty)
